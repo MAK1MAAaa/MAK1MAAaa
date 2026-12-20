@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="700" height="34" viewBox="0 0 700 34" role="img" aria-labelledby="title">
+<title id="title">ArchSearch · Python · 检索全球考古遗址，对照古今地图</title>
+<defs>
+  <clipPath id="frame"><rect width="700" y="-14" height="62" rx="14"/></clipPath>
+
+</defs>
+<g clip-path="url(#frame)">
+  <rect x="0" y="0" width="700" height="34" rx="0" fill="#faf9ff" opacity="1"/>
+  <path d="M30 0V34M30 17h12" stroke="#aaa2c4" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(49 9.5) scale(0.82)" >
+        <path d="M0 3Q0 1 2 1H8L11 4H19Q21 4 21 6V15Q21 17 19 17H2Q0 17 0 15Z" fill="#6a50c2" opacity=".34"/>
+        <path d="M0 8Q0 6 2 6H19Q21 6 21 8V15Q21 17 19 17H2Q0 17 0 15Z" fill="#6a50c2"/>
+        <path d="M2 7H19" stroke="#fff" stroke-opacity=".22"/></g><text x="76" y="22" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="14.6" font-weight="700" fill="#221e40" >ArchSearch</text><text x="217" y="22" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="13.9" font-weight="400" fill="#393653" >检索全球考古遗址，对照古今地图</text><circle cx="549" cy="17" r="3.4" fill="#6a50c2" opacity="1"/><text x="559" y="21.5" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="500" fill="#65617f" >Python</text><g transform="translate(661 9) scale(0.8)" ><path d="M5 15L15 5M5 5H15V15" stroke="#65617f" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></g>
+  <rect x=".5" y="-13.5" width="699" height="61" rx="13.5" fill="none" stroke="#dcd7ed"/>
+</g>
+</svg>

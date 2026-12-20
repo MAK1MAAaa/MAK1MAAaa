@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="700" height="34" viewBox="0 0 700 34" role="img" aria-labelledby="title">
+<title id="title">MACHUN1 · TypeScript · 同步 CHUNITHM 成绩，生成 B30 / B50 成绩图</title>
+<defs>
+  <clipPath id="frame"><rect width="700" y="-14" height="62" rx="14"/></clipPath>
+
+</defs>
+<g clip-path="url(#frame)">
+  <rect x="0" y="0" width="700" height="34" rx="0" fill="#0b1226" opacity="1"/>
+  <path d="M30 0V34M30 17h12" stroke="#4e607f" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(49 9.5) scale(0.82)" >
+        <path d="M0 3Q0 1 2 1H8L11 4H19Q21 4 21 6V15Q21 17 19 17H2Q0 17 0 15Z" fill="#80ebcf" opacity=".34"/>
+        <path d="M0 8Q0 6 2 6H19Q21 6 21 8V15Q21 17 19 17H2Q0 17 0 15Z" fill="#80ebcf"/>
+        <path d="M2 7H19" stroke="#fff" stroke-opacity=".22"/></g><text x="76" y="22" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="14.6" font-weight="700" fill="#f3f4ff" >MACHUN1</text><text x="217" y="22" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="13.9" font-weight="400" fill="#ced7eb" >同步 CHUNITHM 成绩，生成 B30 / B50 成绩图</text><circle cx="549" cy="17" r="3.4" fill="#80ebcf" opacity="1"/><text x="559" y="21.5" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="500" fill="#a4b3d0" >TypeScript</text><g transform="translate(661 9) scale(0.8)" ><path d="M5 15L15 5M5 5H15V15" stroke="#a4b3d0" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></g>
+  <rect x=".5" y="-13.5" width="699" height="61" rx="13.5" fill="none" stroke="#2a3651"/>
+</g>
+</svg>
