@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="880" height="60" viewBox="0 0 880 60" role="img" aria-labelledby="title">
-<title id="title">ls ~/projects · 项目目录</title>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="880" height="67" viewBox="0 0 880 67" role="img" aria-labelledby="title">
+<title id="title">项目目录 · 浏览个人网站上的项目</title>
 <defs>
-  <clipPath id="frame"><rect width="880" y="0" height="76" rx="16"/></clipPath>
+  <clipPath id="frame"><rect width="880" y="-16" height="99" rx="16"/></clipPath>
 
 </defs>
 <g clip-path="url(#frame)">
-  <rect x="0" y="0" width="880" height="60" rx="0" fill="#0b1226" opacity="1"/>
-  <path d="M34 25l7 6.5-7 6.5" stroke="#80ebcf" fill="none" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" /><text x="58" y="38" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" fill="#f3f4ff" >tree</text><text x="116" y="38" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" fill="#bfafff" >~/projects</text><path d="M42 50V60" stroke="#4e607f" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
-  <rect x=".5" y="0.5" width="879" height="75" rx="15.5" fill="none" stroke="#2a3651"/>
+  <rect x="0" y="0" width="880" height="67" rx="0" fill="#0b1226" opacity="1"/>
+  <path d="M34 0.5H846" stroke="#303c57" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M34 29l7 6.5-7 6.5" stroke="#80ebcf" fill="none" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" /><text x="58" y="42" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" fill="#f3f4ff" >tree</text><text x="116" y="42" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" fill="#bfafff" >~/projects</text><path d="M42 57V67" stroke="#4e607f" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x=".5" y="-15.5" width="879" height="98" rx="15.5" fill="none" stroke="#2a3651"/>
 </g>
 </svg>
