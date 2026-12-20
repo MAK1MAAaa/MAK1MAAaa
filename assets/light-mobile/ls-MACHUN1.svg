@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180" height="39" viewBox="0 0 180 39" role="img" aria-labelledby="title">
+<title id="title">MACHUN1 · TypeScript · 同步 CHUNITHM 成绩，生成 B30 / B50 成绩图</title>
+<defs>
+  <clipPath id="frame"><rect width="400" y="-14" height="67" rx="14"/></clipPath>
+  <linearGradient id="band"><stop offset="0" stop-color="#147f80"/><stop offset="0.3333333333333333" stop-color="#4563ac"/><stop offset="0.6666666666666666" stop-color="#7354b7"/><stop offset="1" stop-color="#bc487d"/></linearGradient>
+      <radialGradient id="glow" cx="85%" cy="100%" r="87%">
+        <stop stop-color="#c4bdef" stop-opacity="0.33"/>
+        <stop offset="1" stop-color="#c4bdef" stop-opacity="0"/>
+      </radialGradient>
+      <style>
+        @media (prefers-reduced-motion: no-preference) {
+          .star{animation:spark 2s ease-in-out infinite alternate}
+        }
+        @keyframes spark{0%{opacity:.22}100%{opacity:1}}
+      </style>
+</defs>
+<g clip-path="url(#frame)">
+  <rect x="0" y="0" width="400" height="39" rx="0" fill="#faf9ff" opacity="1"/>
+  <g transform="translate(0 -47) scale(1)" ><rect x="0" y="0" width="400" height="236" rx="0" fill="url(#glow)" opacity="1"/><path fill="url(#band)" d="M93 228h3v2.6h-3ZM98 228h3v2.6h-3ZM103 228h3v2.6h-3ZM108 228h3v2.6h-3ZM113 228h3v2.6h-3ZM123 228h3v2.6h-3ZM128 228h3v2.6h-3ZM133 228h3v2.6h-3ZM138 228h3v2.6h-3ZM143 228h3v2.6h-3ZM148 228h3v2.6h-3ZM153 228h3v2.6h-3ZM158 228h3v2.6h-3ZM163 228h3v2.6h-3ZM163 224h3v2.6h-3ZM168 228h3v2.6h-3ZM173 228h3v2.6h-3ZM178 228h3v2.6h-3ZM183 228h3v2.6h-3ZM188 228h3v2.6h-3ZM193 228h3v2.6h-3ZM198 228h3v2.6h-3ZM203 228h3v2.6h-3ZM208 228h3v2.6h-3ZM213 228h3v2.6h-3ZM213 224h3v2.6h-3ZM218 228h3v2.6h-3ZM218 224h3v2.6h-3ZM218 220h3v2.6h-3ZM223 228h3v2.6h-3ZM223 224h3v2.6h-3ZM228 228h3v2.6h-3ZM228 224h3v2.6h-3ZM233 228h3v2.6h-3ZM233 224h3v2.6h-3ZM238 228h3v2.6h-3ZM243 228h3v2.6h-3ZM243 224h3v2.6h-3ZM248 228h3v2.6h-3ZM248 224h3v2.6h-3ZM253 228h3v2.6h-3ZM258 228h3v2.6h-3ZM268 228h3v2.6h-3ZM273 228h3v2.6h-3ZM273 224h3v2.6h-3ZM278 228h3v2.6h-3ZM278 224h3v2.6h-3ZM283 228h3v2.6h-3ZM283 224h3v2.6h-3ZM283 220h3v2.6h-3ZM288 228h3v2.6h-3ZM288 224h3v2.6h-3ZM288 220h3v2.6h-3ZM293 228h3v2.6h-3ZM293 224h3v2.6h-3ZM293 220h3v2.6h-3ZM298 228h3v2.6h-3ZM298 224h3v2.6h-3ZM298 220h3v2.6h-3ZM303 228h3v2.6h-3ZM303 224h3v2.6h-3ZM303 220h3v2.6h-3ZM308 228h3v2.6h-3ZM308 224h3v2.6h-3ZM308 220h3v2.6h-3ZM313 228h3v2.6h-3ZM313 224h3v2.6h-3ZM313 220h3v2.6h-3ZM318 228h3v2.6h-3ZM323 228h3v2.6h-3ZM333 228h3v2.6h-3ZM338 228h3v2.6h-3ZM338 224h3v2.6h-3ZM338 220h3v2.6h-3ZM343 228h3v2.6h-3ZM343 224h3v2.6h-3ZM348 228h3v2.6h-3ZM348 224h3v2.6h-3ZM348 220h3v2.6h-3ZM353 228h3v2.6h-3ZM353 224h3v2.6h-3ZM353 220h3v2.6h-3ZM358 228h3v2.6h-3ZM358 224h3v2.6h-3ZM358 220h3v2.6h-3ZM363 228h3v2.6h-3ZM363 224h3v2.6h-3ZM363 220h3v2.6h-3ZM363 216h3v2.6h-3ZM363 212h3v2.6h-3ZM368 228h3v2.6h-3ZM368 224h3v2.6h-3ZM368 220h3v2.6h-3ZM368 216h3v2.6h-3ZM368 212h3v2.6h-3ZM373 228h3v2.6h-3ZM373 224h3v2.6h-3ZM373 220h3v2.6h-3ZM373 216h3v2.6h-3ZM378 228h3v2.6h-3ZM378 224h3v2.6h-3ZM378 220h3v2.6h-3Z" opacity="0.32"/><g transform="translate(294 165) scale(0.8333333333333334)" ><path fill="#057e76" d="M-1-6H1V-3H2V-1H5V1H2V3H1V6H-1V3H-2V1H-5V-1H-2V-3H-1Z" class="star" style="animation-delay:-0.3s"/></g><g transform="translate(386 178) scale(0.6666666666666666)" ><path fill="#6a50c2" d="M-1-6H1V-3H2V-1H5V1H2V3H1V6H-1V3H-2V1H-5V-1H-2V-3H-1Z" class="star" style="animation-delay:-1.2s"/></g><g transform="translate(321 129) scale(0.5666666666666667)" ><path fill="#226aa3" d="M-1-6H1V-3H2V-1H5V1H2V3H1V6H-1V3H-2V1H-5V-1H-2V-3H-1Z" class="star" style="animation-delay:-1.8s"/></g><g transform="translate(378 128) scale(0.75)" ><path d="M6 14.2V4.5L17 2V12M6 7.4 17 5M6 14.2a2.7 2.3 0 1 1-5.4 0 2.7 2.3 0 1 1 5.4 0M17 12a2.7 2.3 0 1 1-5.4 0 2.7 2.3 0 1 1 5.4 0" stroke="#b23f78" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></g><rect x="0" y="233.5" width="400" height="2.5" rx="0" fill="url(#band)" opacity="1"/></g><g transform="translate(21 12.940000000000001) scale(0.8)" ><path d="M0 0H8L11 3H20V16H0Z" fill="#325da0"/><path d="M0 0H8L11 3H0Z" fill="#fff" opacity=".21"/></g><text x="43" y="24.9" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="14.7" font-weight="650" fill="#325da0" >MACHUN1</text>
+  <rect x=".5" y="-13.5" width="399" height="66" rx="13.5" fill="none" stroke="#dcd7ed"/>
+</g>
+</svg>

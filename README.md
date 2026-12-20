@@ -1,68 +1,26 @@
 <p>
-  <a href="https://mak1maaaa.github.io/"><picture>
-    <source media="(max-width: 850px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/whoami.svg">
-    <source media="(max-width: 850px)" srcset="./assets/light-mobile/whoami.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/whoami.svg">
-    <img src="./assets/light/whoami.svg" width="100%" align="top" alt="MAK1MAAaa · 音游吃｜计算机研究生在读 · TypeScript、Python、Dart。访问个人网站 mak1maaaa.github.io">
-  </picture></a>
-  <a href="https://mak1maaaa.github.io/#projects"><picture>
-    <source media="(max-width: 850px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/projects.svg">
-    <source media="(max-width: 850px)" srcset="./assets/light-mobile/projects.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects.svg">
-    <img src="./assets/light/projects.svg" width="100%" align="top" alt="项目目录 · 浏览个人网站上的项目">
-  </picture></a>
-  <a href="https://github.com/MAK1MAAaa/MACHUN1"><picture>
-    <source media="(max-width: 850px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/MACHUN1.svg">
-    <source media="(max-width: 850px)" srcset="./assets/light-mobile/MACHUN1.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/MACHUN1.svg">
-    <img src="./assets/light/MACHUN1.svg" width="100%" align="top" alt="MACHUN1 · TypeScript · 同步 CHUNITHM 成绩，生成 B30 / B50 成绩图">
-  </picture></a>
-  <a href="https://github.com/MAK1MAAaa/ArchSearch"><picture>
-    <source media="(max-width: 850px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/ArchSearch.svg">
-    <source media="(max-width: 850px)" srcset="./assets/light-mobile/ArchSearch.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/ArchSearch.svg">
-    <img src="./assets/light/ArchSearch.svg" width="100%" align="top" alt="ArchSearch · Python · 检索全球考古遗址，对照古今地图">
-  </picture></a>
-  <a href="https://github.com/MAK1MAAaa/WW-echo-Helper"><picture>
-    <source media="(max-width: 850px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/WW-echo-Helper.svg">
-    <source media="(max-width: 850px)" srcset="./assets/light-mobile/WW-echo-Helper.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/WW-echo-Helper.svg">
-    <img src="./assets/light/WW-echo-Helper.svg" width="100%" align="top" alt="WW-echo-Helper · Dart · 识别《鸣潮》声骸词条，比较配装">
-  </picture></a>
-  <a href="https://github.com/MAK1MAAaa/WTHelper"><picture>
-    <source media="(max-width: 850px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/WTHelper.svg">
-    <source media="(max-width: 850px)" srcset="./assets/light-mobile/WTHelper.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/WTHelper.svg">
-    <img src="./assets/light/WTHelper.svg" width="100%" align="top" alt="WTHelper · Python · 自动领取 Wuwa Tappo 宝箱，统计敲击次数">
-  </picture></a>
-  <a href="https://mak1maaaa.github.io/#games"><picture>
-    <source media="(max-width: 850px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/games.svg">
-    <source media="(max-width: 850px)" srcset="./assets/light-mobile/games.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/games.svg">
-    <img src="./assets/light/games.svg" width="100%" align="top" alt="游戏目录 · 浏览个人网站上的游戏记录">
-  </picture></a>
-  <a href="https://pjsekai.sega.jp/system/index.html"><picture>
-    <source media="(max-width: 850px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/pjsk.svg">
-    <source media="(max-width: 850px)" srcset="./assets/light-mobile/pjsk.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/pjsk.svg">
-    <img src="./assets/light/pjsk.svg" width="100%" align="top" alt="PJSK · 剧情音游 · 官网">
-  </picture></a>
-  <a href="https://chunithm.sega.jp/"><picture>
-    <source media="(max-width: 850px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/chunithm.svg">
-    <source media="(max-width: 850px)" srcset="./assets/light-mobile/chunithm.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/chunithm.svg">
-    <img src="./assets/light/chunithm.svg" width="100%" align="top" alt="CHUNITHM · 街机音游 · 官网">
-  </picture></a>
-  <a href="https://arcaea.lowiro.com/"><picture>
-    <source media="(max-width: 850px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/arcaea.svg">
-    <source media="(max-width: 850px)" srcset="./assets/light-mobile/arcaea.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/arcaea.svg">
-    <img src="./assets/light/arcaea.svg" width="100%" align="top" alt="Arcaea · 移动端音游 · 官网">
-  </picture></a>
-  <a href="https://wutheringwaves.kurogames.com/jp/"><picture>
-    <source media="(max-width: 850px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/wuwa.svg">
-    <source media="(max-width: 850px)" srcset="./assets/light-mobile/wuwa.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/wuwa.svg">
-    <img src="./assets/light/wuwa.svg" width="100%" align="top" alt="鸣潮 · 开放世界 ARPG · 官网">
-  </picture></a>
+  <a href="https://mak1maaaa.github.io/"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/whoami.svg"><source media="(max-width: 900px)" srcset="./assets/light-mobile/whoami.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/whoami.svg"><img src="./assets/light/whoami.svg" width="100%" align="top" alt="MAK1MAAaa · 音游吃｜计算机研究生在读 · TypeScript、Python、Dart。访问个人网站 mak1maaaa.github.io"></picture></a>
+  <a href="https://mak1maaaa.github.io/#projects" title="~/projects&#10;├── MACHUN1  ·  同步 CHUNITHM 成绩，生成 B30 / B50 成绩图&#10;├── ArchSearch  ·  检索全球考古遗址，对照古今地图&#10;├── WW-echo-Helper  ·  识别《鸣潮》声骸词条，比较配装&#10;└── WTHelper  ·  自动领取 Wuwa Tappo 宝箱，统计敲击次数"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/ls-projects.svg"><source media="(max-width: 900px)" srcset="./assets/light-mobile/ls-projects.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/ls-projects.svg"><img src="./assets/light/ls-projects.svg" width="45%" align="top" alt="ls ~/projects · 项目目录" title="~/projects&#10;├── MACHUN1  ·  同步 CHUNITHM 成绩，生成 B30 / B50 成绩图&#10;├── ArchSearch  ·  检索全球考古遗址，对照古今地图&#10;├── WW-echo-Helper  ·  识别《鸣潮》声骸词条，比较配装&#10;└── WTHelper  ·  自动领取 Wuwa Tappo 宝箱，统计敲击次数"></picture></a><a href="https://mak1maaaa.github.io/#games" title="~/games&#10;├── PJSK  ·  剧情音游&#10;├── CHUNITHM  ·  街机音游&#10;├── Arcaea  ·  移动端音游&#10;└── 鸣潮  ·  开放世界 ARPG"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/ls-games.svg"><source media="(max-width: 900px)" srcset="./assets/light-mobile/ls-games.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/ls-games.svg"><img src="./assets/light/ls-games.svg" width="55%" align="top" alt="ls ~/games · 游戏目录" title="~/games&#10;├── PJSK  ·  剧情音游&#10;├── CHUNITHM  ·  街机音游&#10;├── Arcaea  ·  移动端音游&#10;└── 鸣潮  ·  开放世界 ARPG"></picture></a>
+  <a href="https://github.com/MAK1MAAaa/MACHUN1" title="MACHUN1 · TypeScript&#10;└── 同步 CHUNITHM 成绩，生成 B30 / B50 成绩图"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/ls-MACHUN1.svg"><source media="(max-width: 900px)" srcset="./assets/light-mobile/ls-MACHUN1.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/ls-MACHUN1.svg"><img src="./assets/light/ls-MACHUN1.svg" width="45%" align="top" alt="MACHUN1 · TypeScript · 同步 CHUNITHM 成绩，生成 B30 / B50 成绩图" title="MACHUN1 · TypeScript&#10;└── 同步 CHUNITHM 成绩，生成 B30 / B50 成绩图"></picture></a><a href="https://pjsekai.sega.jp/system/index.html" title="PJSK&#10;└── 剧情音游 · 官网"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/ls-pjsk.svg"><source media="(max-width: 900px)" srcset="./assets/light-mobile/ls-pjsk.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/ls-pjsk.svg"><img src="./assets/light/ls-pjsk.svg" width="55%" align="top" alt="PJSK · 剧情音游 · 官网" title="PJSK&#10;└── 剧情音游 · 官网"></picture></a>
+  <a href="https://github.com/MAK1MAAaa/ArchSearch" title="ArchSearch · Python&#10;└── 检索全球考古遗址，对照古今地图"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/ls-ArchSearch.svg"><source media="(max-width: 900px)" srcset="./assets/light-mobile/ls-ArchSearch.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/ls-ArchSearch.svg"><img src="./assets/light/ls-ArchSearch.svg" width="45%" align="top" alt="ArchSearch · Python · 检索全球考古遗址，对照古今地图" title="ArchSearch · Python&#10;└── 检索全球考古遗址，对照古今地图"></picture></a><a href="https://chunithm.sega.jp/" title="CHUNITHM&#10;└── 街机音游 · 官网"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/ls-chunithm.svg"><source media="(max-width: 900px)" srcset="./assets/light-mobile/ls-chunithm.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/ls-chunithm.svg"><img src="./assets/light/ls-chunithm.svg" width="55%" align="top" alt="CHUNITHM · 街机音游 · 官网" title="CHUNITHM&#10;└── 街机音游 · 官网"></picture></a>
+  <a href="https://github.com/MAK1MAAaa/WW-echo-Helper" title="WW-echo-Helper · Dart&#10;└── 识别《鸣潮》声骸词条，比较配装"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/ls-WW-echo-Helper.svg"><source media="(max-width: 900px)" srcset="./assets/light-mobile/ls-WW-echo-Helper.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/ls-WW-echo-Helper.svg"><img src="./assets/light/ls-WW-echo-Helper.svg" width="45%" align="top" alt="WW-echo-Helper · Dart · 识别《鸣潮》声骸词条，比较配装" title="WW-echo-Helper · Dart&#10;└── 识别《鸣潮》声骸词条，比较配装"></picture></a><a href="https://arcaea.lowiro.com/" title="Arcaea&#10;└── 移动端音游 · 官网"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/ls-arcaea.svg"><source media="(max-width: 900px)" srcset="./assets/light-mobile/ls-arcaea.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/ls-arcaea.svg"><img src="./assets/light/ls-arcaea.svg" width="55%" align="top" alt="Arcaea · 移动端音游 · 官网" title="Arcaea&#10;└── 移动端音游 · 官网"></picture></a>
+  <a href="https://github.com/MAK1MAAaa/WTHelper" title="WTHelper · Python&#10;└── 自动领取 Wuwa Tappo 宝箱，统计敲击次数"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/ls-WTHelper.svg"><source media="(max-width: 900px)" srcset="./assets/light-mobile/ls-WTHelper.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/ls-WTHelper.svg"><img src="./assets/light/ls-WTHelper.svg" width="45%" align="top" alt="WTHelper · Python · 自动领取 Wuwa Tappo 宝箱，统计敲击次数" title="WTHelper · Python&#10;└── 自动领取 Wuwa Tappo 宝箱，统计敲击次数"></picture></a><a href="https://wutheringwaves.kurogames.com/jp/" title="鸣潮&#10;└── 开放世界 ARPG · 官网"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/ls-wuwa.svg"><source media="(max-width: 900px)" srcset="./assets/light-mobile/ls-wuwa.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/ls-wuwa.svg"><img src="./assets/light/ls-wuwa.svg" width="55%" align="top" alt="鸣潮 · 开放世界 ARPG · 官网" title="鸣潮&#10;└── 开放世界 ARPG · 官网"></picture></a>
 </p>
+
+<details>
+<summary title="~/projects&#10;├── MACHUN1  ·  同步 CHUNITHM 成绩，生成 B30 / B50 成绩图&#10;├── ArchSearch  ·  检索全球考古遗址，对照古今地图&#10;├── WW-echo-Helper  ·  识别《鸣潮》声骸词条，比较配装&#10;└── WTHelper  ·  自动领取 Wuwa Tappo 宝箱，统计敲击次数&#10;&#10;~/games&#10;├── PJSK  ·  剧情音游&#10;├── CHUNITHM  ·  街机音游&#10;├── Arcaea  ·  移动端音游&#10;└── 鸣潮  ·  开放世界 ARPG"><samp><strong>tree</strong> ~/projects ~/games</samp></summary>
+
+<p>
+  <a href="https://mak1maaaa.github.io/#projects"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/projects.svg"><source media="(max-width: 900px)" srcset="./assets/light-mobile/projects.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects.svg"><img src="./assets/light/projects.svg" width="100%" align="top" alt="tree ~/projects · 项目目录"></picture></a>
+  <a href="https://github.com/MAK1MAAaa/MACHUN1"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/MACHUN1.svg"><source media="(max-width: 900px)" srcset="./assets/light-mobile/MACHUN1.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/MACHUN1.svg"><img src="./assets/light/MACHUN1.svg" width="100%" align="top" alt="MACHUN1 · TypeScript · 同步 CHUNITHM 成绩，生成 B30 / B50 成绩图"></picture></a>
+  <a href="https://github.com/MAK1MAAaa/ArchSearch"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/ArchSearch.svg"><source media="(max-width: 900px)" srcset="./assets/light-mobile/ArchSearch.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/ArchSearch.svg"><img src="./assets/light/ArchSearch.svg" width="100%" align="top" alt="ArchSearch · Python · 检索全球考古遗址，对照古今地图"></picture></a>
+  <a href="https://github.com/MAK1MAAaa/WW-echo-Helper"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/WW-echo-Helper.svg"><source media="(max-width: 900px)" srcset="./assets/light-mobile/WW-echo-Helper.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/WW-echo-Helper.svg"><img src="./assets/light/WW-echo-Helper.svg" width="100%" align="top" alt="WW-echo-Helper · Dart · 识别《鸣潮》声骸词条，比较配装"></picture></a>
+  <a href="https://github.com/MAK1MAAaa/WTHelper"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/WTHelper.svg"><source media="(max-width: 900px)" srcset="./assets/light-mobile/WTHelper.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/WTHelper.svg"><img src="./assets/light/WTHelper.svg" width="100%" align="top" alt="WTHelper · Python · 自动领取 Wuwa Tappo 宝箱，统计敲击次数"></picture></a>
+  <a href="https://mak1maaaa.github.io/#games"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/games.svg"><source media="(max-width: 900px)" srcset="./assets/light-mobile/games.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/games.svg"><img src="./assets/light/games.svg" width="100%" align="top" alt="tree ~/games · 游戏目录"></picture></a>
+  <a href="https://pjsekai.sega.jp/system/index.html"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/pjsk.svg"><source media="(max-width: 900px)" srcset="./assets/light-mobile/pjsk.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/pjsk.svg"><img src="./assets/light/pjsk.svg" width="100%" align="top" alt="PJSK · 剧情音游 · 官网"></picture></a>
+  <a href="https://chunithm.sega.jp/"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/chunithm.svg"><source media="(max-width: 900px)" srcset="./assets/light-mobile/chunithm.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/chunithm.svg"><img src="./assets/light/chunithm.svg" width="100%" align="top" alt="CHUNITHM · 街机音游 · 官网"></picture></a>
+  <a href="https://arcaea.lowiro.com/"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/arcaea.svg"><source media="(max-width: 900px)" srcset="./assets/light-mobile/arcaea.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/arcaea.svg"><img src="./assets/light/arcaea.svg" width="100%" align="top" alt="Arcaea · 移动端音游 · 官网"></picture></a>
+  <a href="https://wutheringwaves.kurogames.com/jp/"><picture><source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="./assets/dark-mobile/wuwa.svg"><source media="(max-width: 900px)" srcset="./assets/light-mobile/wuwa.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/wuwa.svg"><img src="./assets/light/wuwa.svg" width="100%" align="top" alt="鸣潮 · 开放世界 ARPG · 官网"></picture></a>
+</p>
+
+</details>
